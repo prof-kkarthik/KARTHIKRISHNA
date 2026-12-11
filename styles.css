@@ -1,0 +1,134 @@
+/* Dr. E. Krishna Karthik — faculty profile
+   Edit colours, spacing and typography in the :root variables below.
+   The site uses plain CSS; no framework or external font dependency.
+*/
+:root {
+  --navy: #102b46;
+  --blue: #1d5278;
+  --teal: #287b78;
+  --ink: #1d2935;
+  --muted: #667584;
+  --paper: #ffffff;
+  --tint: #f2f6f8;
+  --line: #dce5ea;
+  --accent: #d9a441;
+  --max: 1120px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 82px; }
+body { margin: 0; color: var(--ink); background: var(--paper); font-family: Georgia, "Times New Roman", serif; line-height: 1.7; }
+a { color: inherit; }
+.container { width: min(var(--max), calc(100% - 44px)); margin-inline: auto; }
+.site-header { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line); backdrop-filter: blur(10px); }
+.nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.brand { color: var(--navy); text-decoration: none; font: 800 1.25rem/1 Arial, sans-serif; letter-spacing: .08em; }
+.brand span { color: var(--teal); }
+.nav-links { display: flex; align-items: center; gap: clamp(12px, 2vw, 25px); list-style: none; padding: 0; margin: 0; }
+.nav-links a { text-decoration: none; color: #405365; font: 600 .83rem/1.2 Arial, sans-serif; }
+.nav-links a:hover, .nav-links a:focus { color: var(--teal); }
+.menu-toggle { display: none; border: 1px solid var(--line); background: white; color: var(--navy); border-radius: 8px; padding: 7px 11px; font-size: 1.2rem; }
+.hero { color: white; background: radial-gradient(circle at 85% 20%, #2d6682 0, transparent 30%), linear-gradient(120deg, #102b46, #173f5d 68%, #1d5a69); padding: 92px 0 88px; }
+.hero-grid { display: grid; grid-template-columns: 1.5fr .8fr; align-items: center; gap: 70px; }
+.eyebrow { margin: 0 0 12px; color: var(--teal); font: 700 .72rem/1.3 Arial, sans-serif; letter-spacing: .17em; text-transform: uppercase; }
+.hero .eyebrow { color: #e5bd68; }
+h1, h2, h3, h4, p { margin-top: 0; }
+h1 { margin-bottom: 8px; font-size: clamp(2.8rem, 6vw, 5.2rem); line-height: 1.02; letter-spacing: -.045em; }
+h1 span { color: #e9c36e; }
+.credentials { margin-bottom: 18px; color: #d9e5ed; font: 600 .95rem Arial, sans-serif; letter-spacing: .06em; }
+.hero-copy { max-width: 620px; color: #e3ebf0; font-size: 1.12rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.button { display: inline-block; padding: 12px 18px; border-radius: 5px; text-decoration: none; font: 700 .85rem Arial, sans-serif; transition: transform .2s, background .2s; }
+.button:hover { transform: translateY(-2px); }
+.primary { color: #172d40; background: #e9c36e; }
+.secondary { color: white; border: 1px solid #91a9b9; }
+.hero-card { padding: 30px 25px; text-align: center; border: 1px solid rgba(255,255,255,.2); border-radius: 10px; background: rgba(255,255,255,.08); box-shadow: 0 18px 45px rgba(0,0,0,.12); }
+.initials { width: 112px; height: 112px; display: grid; place-items: center; margin: 0 auto 18px; border: 2px solid #e9c36e; border-radius: 50%; color: #f2d58e; font: 700 2rem Arial, sans-serif; letter-spacing: .08em; }
+.hero-card-name { margin-bottom: 2px; font-size: 1.18rem; font-weight: bold; }
+.muted { color: var(--muted); }
+.hero-card .muted { color: #c5d3dc; margin-bottom: 15px; }
+.institution { margin-bottom: 0; color: #e3ebf0; font-size: .92rem; }
+.section { padding-block: 82px; }
+.section-tint { background: var(--tint); }
+.section-heading { margin-bottom: 32px; }
+.section-heading h2, .contact-grid h2 { margin: 0; color: var(--navy); font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.15; letter-spacing: -.025em; }
+.about-grid { display: grid; grid-template-columns: 1.3fr .9fr; gap: 55px; align-items: start; }
+.lead { color: #344d60; font-size: 1.2rem; line-height: 1.6; }
+.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.facts div { padding: 18px; border: 1px solid var(--line); border-radius: 7px; background: white; }
+.facts strong { display: block; color: var(--teal); font: 700 1.3rem Arial, sans-serif; }
+.facts span { display: block; margin-top: 5px; color: var(--muted); font-size: .82rem; line-height: 1.4; }
+.timeline { margin-top: 52px; }
+.timeline h3, .subheading { margin-bottom: 20px; color: var(--navy); font-size: 1.25rem; }
+.timeline article { display: grid; grid-template-columns: 190px 1fr; gap: 22px; padding: 18px 0; border-top: 1px solid var(--line); }
+.timeline article > span { color: var(--teal); font: 700 .83rem Arial, sans-serif; padding-top: 3px; }
+.timeline h4 { margin: 0 0 3px; font-size: 1.05rem; }
+.timeline p { margin: 0; color: var(--muted); }
+.research-card { max-width: 850px; padding: 30px; background: white; border-left: 4px solid var(--teal); box-shadow: 0 8px 28px rgba(16,43,70,.06); }
+.research-card h3 { color: var(--navy); font-size: 1.45rem; line-height: 1.4; }
+.research-card p:last-child { margin-bottom: 0; }
+.tag { color: var(--teal); font: 700 .75rem Arial, sans-serif; letter-spacing: .1em; text-transform: uppercase; }
+.subheading { margin-top: 38px; }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.chips span { padding: 8px 13px; border: 1px solid #cfdbdf; border-radius: 30px; color: #345166; background: #fff; font: 600 .82rem Arial, sans-serif; }
+.narrow { max-width: 800px; }
+.teaching-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
+.info-card { padding: 23px; border: 1px solid var(--line); border-radius: 7px; background: white; }
+.info-card h3 { color: var(--navy); font-size: 1.08rem; }
+.info-card p { margin: 0; color: var(--muted); font-size: .95rem; }
+.highlight-line { margin-top: 20px; padding: 17px 20px; border-left: 3px solid var(--accent); background: var(--tint); }
+.publication-list { padding-left: 24px; }
+.publication-list li { padding: 0 0 16px 7px; }
+.publication-list li::marker { color: var(--teal); font-weight: bold; }
+.publication-list strong, .publication-list span { display: block; }
+.publication-list strong { color: var(--navy); line-height: 1.45; }
+.publication-list span { margin-top: 3px; color: var(--muted); font-size: .91rem; line-height: 1.55; }
+.compact { columns: 2; column-gap: 42px; }
+.compact li { break-inside: avoid; }
+.note, .small-muted { color: var(--muted); font-size: .86rem; }
+.more-publications { margin-top: 20px; padding: 16px 20px; border: 1px solid var(--line); border-radius: 6px; background: white; }
+.more-publications summary { color: var(--navy); cursor: pointer; font-weight: bold; }
+.more-publications ul { margin-bottom: 0; }
+.placeholder-card { max-width: 800px; padding: 24px; border: 1px dashed #9aadb9; border-radius: 7px; background: var(--tint); }
+.placeholder-card p:last-child { margin-bottom: 0; }
+.contact-section { color: white; background: var(--navy); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+.contact-grid h2 { color: white; }
+.contact-grid .eyebrow { color: #e9c36e; }
+.contact-grid .lead { color: #d2dfe7; }
+.contact-card { padding: 25px 28px; border: 1px solid #456176; border-radius: 8px; background: #173852; }
+.contact-card p { margin: 0; padding: 12px 0; border-bottom: 1px solid #38566d; color: #e1eaf0; overflow-wrap: anywhere; }
+.contact-card p:last-child { border: 0; }
+.contact-card span { display: block; margin-bottom: 3px; color: #a9c1d0; font: 700 .72rem Arial, sans-serif; letter-spacing: .1em; text-transform: uppercase; }
+.contact-card a { color: #f0cf82; text-decoration: none; }
+.contact-card a:hover { text-decoration: underline; }
+.footer { padding: 20px 0; color: #b9c7d0; background: #0b2033; font: .78rem Arial, sans-serif; }
+.footer .container { display: flex; justify-content: space-between; gap: 16px; }
+@media (max-width: 850px) {
+  .nav-links { gap: 12px; }
+  .nav-links a { font-size: .75rem; }
+  .hero-grid { gap: 35px; }
+  .about-grid { gap: 30px; }
+  .teaching-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 680px) {
+  .container { width: min(100% - 32px, var(--max)); }
+  .nav { min-height: 64px; flex-wrap: wrap; }
+  .menu-toggle { display: block; }
+  .nav-links { display: none; flex-basis: 100%; flex-direction: column; align-items: stretch; gap: 0; padding: 0 0 12px; }
+  .nav-links.open { display: flex; }
+  .nav-links li a { display: block; padding: 10px 2px; font-size: .9rem; }
+  .hero { padding: 65px 0; }
+  .hero-grid, .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 30px; }
+  .hero-card { max-width: 390px; }
+  .section { padding-block: 58px; }
+  .facts { grid-template-columns: 1fr 1fr; }
+  .timeline article { grid-template-columns: 1fr; gap: 5px; }
+  .teaching-grid { grid-template-columns: 1fr; }
+  .compact { columns: 1; }
+  .research-card { padding: 22px; }
+  .footer .container { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; }
+}
